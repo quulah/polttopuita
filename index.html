@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polttopuita kotiin verkosta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Polttopuita kotiin verkosta!</h1>
+    </header>
+
+    <marquee>NYT KOTIINKULJETUS SUORAAN PIHALLESI! TILAUKSET MYÖS PUHELIMITSE 040-1234567!</marquee>
+
+    <div class="container">
+        <p>Tilaa polttopuut suoraan kotiovellesi – toimitus helikopterilla verkossa!</p>
+        
+        <img src="images/toimitus.png" alt="Helikopteri toimittaa polttopuita verkossa" width="400">
+        <p><em>Helikopteri toimittaa polttopuita verkossa.</em></p>
+
+        <h3>Hinta</h3>
+        <p>Yksi motti (kuutiometri) koivuhalkoja maksaa 200 Suomen Markkaa.</p>
+
+        <h2>Tilauslomake</h2>
+        <form action="#" method="post">
+            <label for="name">Nimi:</label><br>
+            <input type="text" id="name" name="name"><br><br>
+            
+            <label for="address">Osoite:</label><br>
+            <input type="text" id="address" name="address"><br><br>
+            
+            <label for="phone">Puhelinnumero:</label><br>
+            <input type="text" id="phone" name="phone"><br><br>
+            
+            <label for="amount">Määrä (kuutiometriä):</label><br>
+            <input type="number" id="amount" name="amount" min="1" max="10"><br><br>
+
+            <label for="delivery_type">Toimitustapa:</label><br>
+            <select id="delivery_type" name="delivery_type">
+                <option value="helicopter">Helikopteritoimitus verkossa</option>
+            </select><br><br>
+            
+            <input type="submit" value="Lähetä tilaus">
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; 1996 PolttopuuVerkko Oy</p>
+        <p>Teuvo "Teko" Älynen, Persteentie 5, 14820 Tuulos</p>
+        <p>Kävijälaskuri:</p>
+        <img src="https://gifcities.org/assets/images/counter.gif" alt="visitor counter">
+    </footer>
+
+</body>
+</html>
